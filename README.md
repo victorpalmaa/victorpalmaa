@@ -3,7 +3,7 @@
   <h1>Victor De Palma 👨‍💻</h1>
   
   <p align="center">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Analise+De+Dados;Python;Banco+De+Dados;Melhoria+De+Processos;Automacao;BI;IA;React;Frontend;Backend;Etc&center=true&width=500&height=45&font=Fira+Code&pause=1000&v=3" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?lines=Analise+De+Dados;Python;Banco+De+Dados;Melhoria+De+Processos;Automacao;BI;IA;React;Frontend;Backend&center=true&width=500&height=45&font=Fira+Code&pause=1000&v=3" alt="Typing SVG" />
   </p>
   
   <h3>Python | Data Analyst | Data Solutions Developer</h3>
